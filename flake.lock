@@ -628,11 +628,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796201608,
-        "narHash": "sha256-CjtotncPph50rRgMd2DxActLk4pWcBMKVP7lRqDPsyo=",
+        "lastModified": 1796226491,
+        "narHash": "sha256-vG8OEOlT7NOqmdklyJVVycKkeJaD6Yp6lG5eLoMcGIw=",
         "owner": "RCasatta",
         "repo": "forge-sync",
-        "rev": "be914e12510d19640fb9f5552d23c9fe254012cd",
+        "rev": "937230c941768652052a96ab7a2cdabc960a2833",
         "type": "github"
       },
       "original": {
