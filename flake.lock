@@ -1089,11 +1089,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795696241,
-        "narHash": "sha256-z+2aO5Z9F9+vISM2rVamvWLS5tmZRMXcX7YEQnXtZDA=",
+        "lastModified": 1795703839,
+        "narHash": "sha256-MGHhMvfMZXzdH+sbPmKLEToBGGcluWvB4ThCra9/U/E=",
         "owner": "RCasatta",
         "repo": "waterfalls",
-        "rev": "f40dbb4256b0599b69505e6b7e9a12f4ccf548ee",
+        "rev": "700147ca64875b7c547727a2fba6eb479829635a",
         "type": "github"
       },
       "original": {
